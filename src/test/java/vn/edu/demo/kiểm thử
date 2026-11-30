@@ -1,0 +1,10 @@
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+@Test
+void testCountPassing() {
+    int[] scores = {60, 40};
+
+    int result = ScoreAnalyzer.countPassing(scores);
+
+    assertEquals(1, result);
+}
